@@ -4,6 +4,7 @@ import { useGraduate } from './hooks/useGraduate';
 function App() {
   const studentsService = useStudent();
   const graduatesService = useGraduate();
+  const { faker } = require('@faker-js/faker');
 
   function zeroPad(num, length = 3) {
     return String(num).padStart(length, '0');
@@ -25,7 +26,8 @@ function App() {
         </button>
 
         <button
-          className="ml-4 py-1 px-4 rounded text-white bg-rose-500">
+          className="ml-4 py-1 px-4 rounded text-white bg-rose-500"
+          onClick={studentsService.createStudent}>
           Create Student
         </button>
 

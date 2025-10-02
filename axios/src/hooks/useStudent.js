@@ -18,7 +18,7 @@ export function useStudent() {
   }
 
   async function createStudent() {
-    const response = await axios.post('', {});
+    const response = await axios.post(`${BASE_URL}/students`, {});
 
     setStudents(prev => [...prev, response.data]);
   }
